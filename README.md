@@ -1,6 +1,4 @@
 # Etapa1-CarolinaCortes
-
-# Etapa1-CarolinaCortes
 ## Carolina Cortes Rodriguez
 
 ![Foto de Carolina](https://media.licdn.com/dms/image/v2/D4E03AQH_qTylpiHw3A/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1690684476292?e=1782950400&v=beta&t=Mpbo3VZhlqJO72l-puCgBpZEMnFL_SLPYb0IwTKTizM)
